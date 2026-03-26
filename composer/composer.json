@@ -1,0 +1,17 @@
+{
+    "name": "izzy/composer",
+    "autoload": {
+        "psr-4": {
+            "Izzy\\Composer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Amune Israel",
+            "email": "amuneisrael224@gmail.com"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
